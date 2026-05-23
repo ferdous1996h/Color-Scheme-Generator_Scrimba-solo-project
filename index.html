@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Color Scheme Generator</title>
+</head>
+
+<body class="bg-black flex items-center h-dvh">
+  <main class="border-2 m-auto border-red-600 w-[25em] h-[25em] text-white">
+    <section class="p-2">
+      <form id="formMAIN" action="" class="flex justify-between">
+        <input class="h-10 rounded-lg" type="color" name="seedColor" id="seedColorID">
+        <label for="color_schemes"></label>
+        <select class="border-1 rounded-lg border-blue-200 p-2 bg-black text-sm" name="color_schemes" id="color_schemesID">
+          <option value="monochrome">Monochrome</option>
+          <option value="monochrome-dark">Monochrome-Dark</option>
+          <option value="monochrome-light">Monochrome-Light</option>
+          <option value="analogic">Analogic</option>
+          <option value="complement">Complement</option>
+          <option value="analogic-complement">Analogic Complement</option>
+          <option value="analogic-complement">Analogic-Complement</option>
+          <option value="Triad">triad</option>
+        </select>
+        <button class="text-xs bg-gray-700 rounded-lg p-2 flex items-center" type="submit">Get color schemes</button>
+      </form>
+    </section>
+    <section class="h-9/12 colorBOXS grid grid-flow-col">
+
+    </section>
+  </main>
+  <script src="./script.js"></script>
+</body>
+
+</html>
